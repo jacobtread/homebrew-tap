@@ -1,25 +1,25 @@
 class TilepadCli < Formula
   desc "CLI for developing tilepad plugins"
   homepage "https://tilepad.pages.dev"
-  version "0.6.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TilePad/tilepad-cli/releases/download/0.6.0/tilepad-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "671bae55d442e985d06c5ecbd6afb366b65d5407c2f2a79d0978e25c94519e6d"
+      url "https://github.com/TilePad/tilepad-cli/releases/download/0.7.0/tilepad-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "7cba5b9d857fa727a14416138abecc80ef4d785e99dc07a2e759941c974f198f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TilePad/tilepad-cli/releases/download/0.6.0/tilepad-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "51eacce4c18c46f998d41d174e647a88f9e4567aeca52016678a10a7d73fa924"
+      url "https://github.com/TilePad/tilepad-cli/releases/download/0.7.0/tilepad-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "1b83bdeef2393a4f641ad566e7c02ef3c672f1c9a37775dac7ee3e8c5fe2a9a5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TilePad/tilepad-cli/releases/download/0.6.0/tilepad-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "75b957f75cb539c2ae38de7084a5a21f259b46c4f6f8408471032f69644304bf"
+      url "https://github.com/TilePad/tilepad-cli/releases/download/0.7.0/tilepad-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0529efe403812c0e5b583bdf3cc43491775a866bc0b4232dfd0777ead6909f74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TilePad/tilepad-cli/releases/download/0.6.0/tilepad-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "979e7608822d3423e3aa7771bc2853cc64cadfa585d89924671554649e0126d6"
+      url "https://github.com/TilePad/tilepad-cli/releases/download/0.7.0/tilepad-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f5e90620e1db4e69ef43ca8df7ad430ebba50211945ce09c5768e294d1996038"
     end
   end
   license "MIT"
